@@ -23,28 +23,11 @@ Computer and Control Systems Engineering graduate, Mansoura University (2021-202
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" height="28">
 </p>
 
-## Currently working on
+## Projects
 
-**Makani**: a restaurant ordering platform I built and deployed end to end. A Next.js storefront and an Express + PostgreSQL API, shipped with Docker and GitHub Actions CI/CD, running at [makani-web.onrender.com](https://makani-web.onrender.com).
+**GenLearn** — AI-powered learning platform, my graduation project. I built the backend: NestJS, TypeScript, PostgreSQL and TypeORM, with Azure Blob Storage, Azure Service Bus and Azure OpenAI. [Gen-Learn-BackEnd](https://github.com/Gen-Learn/Gen-Learn-BackEnd)
 
-Alongside it, going deeper on cloud and DevOps: Azure services, containerisation and deployment pipelines.
-
-## Featured projects
-
-### GenLearn: AI-powered learning platform
-[Organization](https://github.com/Gen-Learn) | Graduation project, Mansoura University
-
-Turns dense, unstructured study material into structured courses. I built the backend, [Gen-Learn-BackEnd](https://github.com/Gen-Learn/Gen-Learn-BackEnd): NestJS, TypeScript, PostgreSQL and TypeORM, with Azure Blob Storage, Azure Service Bus and Azure OpenAI.
-
-### Makani: restaurant ordering platform
-[Repository](https://github.com/M0hamed-Gamall/restaurant-site) | [Live site](https://makani-web.onrender.com)
-
-Delivery ordering for a restaurant where most dishes are sold in several sizes. Next.js and Tailwind on the front, an Express and PostgreSQL API behind it, an SQL migration runner, and CI that tests against a temporary Postgres before every deploy.
-
-### Task-Grading-Hub: task submission and grading API
-[Repository](https://github.com/M0hamed-Gamall/Task-Grading-Hub)
-
-REST API for managing task submissions and grading, with role-based authentication. TypeScript.
+**Task-Grading-Hub** — REST API for managing task submissions and grading, with role-based authentication. TypeScript. [Repository](https://github.com/M0hamed-Gamall/Task-Grading-Hub)
 
 ## Competitive programming
 
